@@ -1,0 +1,117 @@
+Viewport Crew Studio 1.1.0
+Player presets and crew members for Starfield
+
+PLAYER PRESETS
+
+1. Select Player preset at the top. Choose an adult template and a format.
+2. Add a clear front portrait. Optional side and three-quarter views help with depth.
+   Use photos with permission or use a fictional adult.
+3. Choose a file label, set appearance options and select Build.
+4. Review the fit, approve it, then choose Export player preset.
+5. Use Open exports to find your ZIP. Install one version with your mod manager
+   and enable its plugin if present. The app leaves existing saves alone.
+
+Biometric ID
+  Enable the VPID plugin. Look for the new entry at the end of the Biometric ID
+  list in character creation. It uses Starfield's stock controls. You can edit it.
+
+CharGenMenu JSON
+  Enable compatible versions of SFSE and CharGenMenu and launch through SFSE.
+  Install the VPCG archive so its JSON appears under SFSE/Plugins/Chargen/Presets.
+  In creation, choose the preset in the Preset tab and press F9 to load it.
+  You can choose your final player name and pronouns in character creation.
+  The JSON includes the label and stock appearance values.
+
+The two formats above approximate the preview using game controls. They omit
+the custom surface and sculpt. You can export both from a single reviewed fit.
+
+High Detail head
+  Select High Detail head, tick High Detail Mode with permission, and build.
+  A successful photo skin fit is required. Choose Export player preset and
+  note the Starfield Skin Tone number shown when the export finishes.
+
+  Enable the entire VPHD ZIP with your mod manager. Its ESM and both BA2 files
+  belong together. Keep them enabled while playing this character. In character
+  creation select the new Biometric ID. Its position depends on your load order.
+
+  The fitted sculpt and photo skin use Starfield's head material. Changing
+  the skin tone can hide the photo detail. Restore the original Skin Tone
+  number shown by Crew Studio to bring it back.
+  Choosing a different preset resets the face. The ZIP includes photo-derived
+  face textures. Treat these as private when working with a real portrait.
+
+A ZIP with the same name is never replaced. Choose a new label for a variation.
+A player preview takes no recruitment slot. Player mode always saves a ZIP,
+including when your crew installation destination is set to Starfield or MO2.
+
+CREW MEMBERS
+QUICK START
+
+1. Start Viewport Crew Studio. It finds your Starfield by itself.
+2. Drop a clear front portrait of one adult onto the left side.
+   A three-quarter view and a side shot make the likeness much better.
+3. Choose a specialty and, if you like, a name.
+4. Select Build. With a recommended NVIDIA graphics card this takes about ten minutes, with any other card one to two hours.
+5. Compare the faces. If you want to change something, open Appearance.
+   Another hairstyle, eye color or slider takes three to four minutes and leaves the rest of the face as it is.
+6. Tick "I approve this NPC preview" and select Install in Starfield.
+7. Start the game. Your new crew member waits in The Viewport, the bar in New Atlantis.
+
+
+HIGH DETAIL MODE
+
+High Detail Mode uses the skin and facial features from your portraits.
+Use your own photos, a fictional adult or photos of an adult who has given permission.
+If a photo skin fit fails, use a clear, well-lit front view and build again.
+
+
+YOU NEED
+
+- Windows 10 (version 1809 or newer) or Windows 11, 64-bit
+  (N editions also need Microsoft's Media Feature Pack: Settings, Optional features)
+- Starfield from Steam or the Xbox app
+- 16 GB of memory
+- An internet connection for the web installation. With an NVIDIA graphics card Setup downloads about 3.1 GB, else 1.1 GB.
+- About 8 GB of free space during the installation, 5 GB afterwards. Without an NVIDIA card 4 GB and 2 GB.
+- Recommended: an NVIDIA graphics card of the GTX 16 or RTX series with 6 GB or more.
+  With any other card the processor does the work. A build then takes one to two hours, and more on older processors.
+  If you add an NVIDIA card later, run the setup again. It then installs the faster version.
+
+Close Starfield while you build and install.
+
+
+WHERE CREW MEMBERS GO
+
+Select Game data at the top right to see or change this.
+
+- Starfield: the app copies three files into the game's Data folder and switches the crew member on in the plugin list
+  (%LOCALAPPDATA%\Starfield\Plugins.txt). It saves a copy of that list before the first change.
+- Mod Organizer 2: the app adds a mod of its own to the profile you choose and switches it on.
+- ZIP file only: the app saves a ZIP. Install it with any mod manager.
+
+The Viewport has room for sixteen crew members made with this app. To make room, remove one under My crew.
+If you have hired someone, dismiss them in the game and save before you remove them.
+
+
+IF SOMETHING DOES NOT WORK
+
+- "Starfield was not found": select Game data and choose your Starfield folder.
+- The crew member does not appear: open My crew. It shows whether everyone is switched on.
+  If you start the game through Mod Organizer 2, that must also be chosen under Game data.
+- The face does not look right: use a sharp, evenly lit photo with a relaxed face, no glasses, and the hair away from the
+  forehead. Put the straightest front view first.
+
+
+PRIVACY
+
+The app processes portraits locally. The online installer needs internet access during setup.
+Setup verifies the libraries from their publishers or mirrors. High Detail exports can include photo-derived textures. Previews are kept in the app's folder under Reviews, the newest fifteen at most.
+
+
+LICENSE
+
+Crew Studio is free software under the GNU GPL version 3, see LICENSE.txt. Its source is in the Source and PortraitEngine
+folders. The other programs and libraries in this package keep their own licenses, see CrewStudio-Notices.
+
+This is an unofficial tool. It is not made or endorsed by Bethesda Softworks. Starfield is a trademark of its owner.
+

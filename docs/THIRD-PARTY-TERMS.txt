@@ -1,0 +1,64 @@
+Terms for the closed libraries in this package
+
+Viewport Crew Studio itself is free software under the GNU GPL, version 3.
+The files named here are not part of that license. They belong to NVIDIA,
+Intel and Microsoft and are installed unchanged, in binary form, for use by
+this program. The web installer obtains them from the vendors or package publishers.
+The offline installer includes them. Nothing here limits your rights to the program's own source
+code or to any other free software in this package.
+
+For the files named below:
+  - Use them only as part of Viewport Crew Studio or a changed version of it.
+  - Do not pass them on by themselves.
+  - Do not reverse engineer, decompile, disassemble or change them, except
+    where the law allows it regardless of such a term.
+  - Do not remove their copyright and other notices.
+  - They come without any warranty. Their owners are not liable for damage,
+    to the extent their licenses say so and the law allows it.
+  - Export laws of the United States and other countries may apply to them.
+The full terms of the owners count. NVIDIA, Intel and Microsoft did not make,
+test or endorse this program.
+
+NVIDIA CUDA Toolkit 13.2
+  Terms    NVIDIA-CUDA-Toolkit-EULA.txt, last updated 26 January 2026
+           https://docs.nvidia.com/cuda/eula/
+  Use      For systems with NVIDIA graphics cards. The setup installs these
+           files only there.
+  Files    Identity/site-gpu/nvidia/cu13/bin/x86_64
+           cublas64_13.dll, cublasLt64_13.dll, cudart64_13.dll,
+           cufft64_12.dll, cufftw64_12.dll, cupti64_2026.1.2.dll,
+           curand64_10.dll, cusolver64_12.dll, cusparse64_12.dll,
+           nvblas64_13.dll, nvJitLink_130_0.dll,
+           nvrtc64_130_0.dll, nvrtc-builtins64_132.dll
+           Identity/site-gpu/torch/lib/nvToolsExt64_1.dll
+
+NVIDIA cuDNN 9.28.1
+  Terms    NVIDIA-cuDNN-LICENSE.txt
+  Use      For systems with NVIDIA graphics cards.
+  Files    Identity/site-gpu/nvidia/cudnn/bin, every cudnn*.dll
+
+Intel oneAPI Math Kernel Library
+  Copyright Intel Corporation
+  Terms    Intel-oneMKL-LICENSE.txt, Intel Simplified Software License
+  Files    Built into torch/lib/torch_cpu.dll by PyTorch, in Identity/site-gpu
+           or Identity/site-cpu
+
+Intel OpenMP runtime 2026.2.1
+  Copyright Intel Corporation
+  Terms    Intel-OpenMP-LICENSE.txt, Intel End User License Agreement for
+           Developer Tools, and Intel-OpenMP-THIRD-PARTY.txt.
+           The limits of liability in its section 7 also apply to you.
+  Files    torch/lib/libiomp5md.dll, libiompstubs5md.dll, in Identity/site-gpu
+           or Identity/site-cpu
+
+Intel Integrated Performance Primitives 2021 Update 10
+  Copyright Intel Corporation
+  Terms    Intel Simplified Software License, the same text as
+           Intel-oneMKL-LICENSE.txt
+  Files    Built into Python/Packages/cv2/cv2.pyd by OpenCV
+
+Microsoft Visual C++ runtime
+  Copyright Microsoft Corporation
+  Terms    Microsoft Software License Terms for Visual Studio, distributable
+           code. https://visualstudio.microsoft.com/license-terms/
+  Files    msvcp140*.dll, vcruntime140*.dll, vcomp140.dll, concrt140.dll

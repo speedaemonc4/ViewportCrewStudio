@@ -1,0 +1,335 @@
+Source code, versions and credits
+
+Viewport Crew Studio 1.1.0, installer revision 2
+Copyright 2026 the Viewport Crew Studio contributors. GNU GPL, version 3 only.
+The complete source comes with the program. The C# and XAML code, the project,
+the locked dependencies and the packaging scripts are in Source. The Python
+scripts in PortraitEngine are the program itself and are shipped as source,
+together with the numeric calibration files and model inputs they use.
+All other programs and libraries keep the licenses of their authors.
+
+The web installer checks every download against its pinned SHA-256 digest.
+Source/web-downloads.txt lists primary addresses, file sizes and digests.
+Source/setup.iss lists the alternate Blender mirrors. The offline installer
+includes both hardware variants and their required files. The program
+itself does not contact these addresses.
+This file says where the source of every other part is.
+If an address stops working, ask the publisher of Viewport Crew Studio on the
+page where you downloaded it. The source of the GPL parts stays available for
+as long as this version is offered.
+
+Contents
+  1. Blender
+  2. Python and its packages
+  3. Likeness engine: PyTorch, models and their packages
+  4. Closed libraries
+  5. .NET dependencies
+
+
+1. Blender 4.5.18 LTS, Windows x64, build 4b433dc91dcc
+
+Copyright Blender Foundation and contributors. GNU GPL, version 3 or later
+for the distributed Blender binary with its linked libraries. See
+Blender/copyright.txt and Blender/license/license.md for contributor credits,
+library versions, source projects and terms.
+
+Blender is a separate program. Viewport Crew Studio starts it in the
+background and exchanges files with it. Every Blender file here is identical
+to the file in the official ZIP. Only a part of the ZIP is installed. Left out
+are developer tools, tests, bundled installers, sample assets, translations
+and GPU kernels the portrait renderer does not select. The .zst files are
+Cycles shader kernels in Blender's own compressed format, not installers.
+
+The original package
+  https://download.blender.org/release/Blender4.5/blender-4.5.18-windows-x64.zip
+      SHA256 a30713554b8fe83e92114d7792a75cbc5204333b6edd886852c82195572a6c34
+
+Complete corresponding source
+  Blender itself, with the scripts that build it
+  https://download.blender.org/source/blender-4.5.18.tar.xz
+  https://projects.blender.org/blender/blender/src/commit/4b433dc91dcc616aab70a5845d622a687f7b95fb
+
+  How the libraries are built, their exact versions, addresses and checksums
+  https://projects.blender.org/blender/blender/src/commit/4b433dc91dcc616aab70a5845d622a687f7b95fb/build_files/build_environment
+      see cmake/versions.cmake
+
+  Source archives of the libraries, collected by Blender
+  https://projects.blender.org/blender/lib-source/src/commit/15315f480287ffb8b7de857cadb590680874b5dc
+
+  Library archives newer than that collection
+  http://prdownloads.sourceforge.net/libpng/libpng-1.6.58.tar.xz
+      SHA256 28eb403f51f0f7405249132cecfe82ea5c0ef97f1b32c5a65828814ae0d34775
+  https://github.com/AcademySoftwareFoundation/openexr/archive/v3.3.11.tar.gz
+      MD5 44b9448c981d47480e436236faad39e1
+  https://github.com/AcademySoftwareFoundation/OpenImageIO/archive/refs/tags/v3.0.19.1.tar.gz
+      MD5 c25221e9d7abe6d4201e503e20bf55b1
+  http://download.osgeo.org/libtiff/tiff-4.7.1.tar.gz
+      MD5 f1044dd3b4466cc53464210148e08146
+  https://www.python.org/ftp/python/3.11.15/Python-3.11.15.tar.xz
+      MD5 a2343c36ae515542c965b5768be4de42
+  https://github.com/uclouvain/openjpeg/archive/v2.5.4.tar.gz
+      SHA256 a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a
+  http://ffmpeg.org/releases/ffmpeg-7.1.4.tar.bz2
+      SHA256 de02003e8a7f7b08179ddf4a1fdc2599570ca02725fec9a1e465374fd4e514aa
+  https://download.gnome.org/sources/libxml2/2.13/libxml2-2.13.9.tar.xz
+      MD5 ad95ba044a372e2f4c886cbac679e798
+  https://www.openssl.org/source/openssl-3.1.8.tar.gz
+      SHA256 d319da6aecde3aa6f426b44bbf997406d95275c5c59ab6f6ef53caaa079f456f
+
+  The libraries as compiled by Blender for Windows
+  https://projects.blender.org/blender/lib-windows_x64/src/commit/a42b02729a0cd508a52e2d9af5ecd6a7cbdf5e2e
+
+
+2. Python 3.14.3 for Windows x64
+See Python/LICENSE.txt. The runtime is isolated by python314._pth. Selected
+third-party wheels retain their notices in Python/Packages. Their source
+releases are listed below. FlatBuffers uses the Apache 2.0 license included
+in Model-Licenses. The runtime subset omits development and sample files,
+the optional OpenCV video backend and unused data for the SciPy Sobol sampler.
+See Blender/license for the separate Python runtime included with Blender.
+
+https://www.python.org/downloads/release/python-3143/
+https://github.com/google/flatbuffers/tree/v25.12.19
+
+https://pypi.org/project/absl-py/2.5.1/#files
+https://pypi.org/project/certifi/2026.11.20/#files
+https://pypi.org/project/cffi/2.1.1/#files
+https://pypi.org/project/contourpy/1.4.0/#files
+https://pypi.org/project/cycler/0.12.1/#files
+https://pypi.org/project/flatbuffers/25.12.19/#files
+https://pypi.org/project/fonttools/4.69.1/#files
+https://pypi.org/project/kiwisolver/1.5.1/#files
+https://pypi.org/project/lz4/4.4.5/#files
+https://pypi.org/project/matplotlib/3.11.2/#files
+https://pypi.org/project/mediapipe/1.5.0/#files
+https://pypi.org/project/numpy/2.5.5/#files
+https://pypi.org/project/opencv-contrib-python/5.1.0.95/#files
+https://pypi.org/project/packaging/26.4/#files
+https://pypi.org/project/pillow/13.0.0/#files
+https://pypi.org/project/pycparser/3.12/#files
+https://pypi.org/project/pyparsing/3.3.4/#files
+https://pypi.org/project/python-dateutil/4.0.0/#files
+https://pypi.org/project/scipy/1.18.1/#files
+https://pypi.org/project/sounddevice/0.5.6/#files
+https://pypi.org/project/typing_extensions/4.16.0/#files
+https://pypi.org/project/tzdata/2026.6/#files
+
+opencv-contrib-python contains Intel Integrated Performance Primitives. See
+section 4 and LICENSE-3RD-PARTY.txt in its folder in Python/Packages.
+
+
+3. Likeness engine
+
+These parts are in Identity. Dependencies-AI.csv lists every package with its
+version, license, license text and address. AI-Models.txt describes the two
+models. The program files of the packages are unchanged. Left out are
+files that only serve to compile other programs against them.
+
+PyTorch 2.16.0. PCs with an NVIDIA graphics card get the build for CUDA 13.2 in
+Identity/site-gpu, all others the plain build in Identity/site-cpu.
+Copyright Meta Platforms and contributors. BSD style license, see
+PyTorch-LICENSE.txt and PyTorch-NOTICE.txt. The licenses of everything built
+into it are in the torch dist-info/licenses folder of either one.
+  https://github.com/pytorch/pytorch/tree/3136e671b6655d0fc6b0ac390914ce030fdb473c
+  https://download.pytorch.org/whl/cu132/torch/
+  https://download.pytorch.org/whl/cpu/torch/
+
+Packages from the Python Package Index
+  https://pypi.org/project/filelock/4.7.0/#files
+  https://pypi.org/project/fsspec/2026.9.0/#files
+  https://pypi.org/project/Jinja2/3.1.6/#files
+  https://pypi.org/project/MarkupSafe/3.0.4/#files
+  https://pypi.org/project/ml-dtypes/0.7.0/#files
+  https://pypi.org/project/mpmath/1.4.1/#files
+  https://pypi.org/project/networkx/3.7/#files
+  https://pypi.org/project/onnx/1.24.0/#files
+  https://pypi.org/project/protobuf/7.37.1/#files
+  https://pypi.org/project/sympy/1.14.0/#files
+  https://pypi.org/project/typing-extensions/4.16.0/#files
+  https://pypi.org/project/cuda-pathfinder/1.10.0/#files
+  https://pypi.org/project/nvidia-nvtx/13.2.86/#files
+
+
+4. Closed libraries
+
+These files are not free software. No source is available for them. They are
+used under the terms of their owners. Those terms, and what you may do
+with the files, are in THIRD-PARTY-TERMS.txt.
+
+  NVIDIA CUDA Toolkit libraries and NVIDIA cuDNN, in Identity/site-gpu/nvidia,
+    and nvToolsExt64_1.dll in Identity/site-gpu/torch/lib
+  Intel oneAPI Math Kernel Library, built into
+    torch/lib/torch_cpu.dll in Identity/site-gpu or Identity/site-cpu
+  Intel OpenMP runtime 2026.2.1, libiomp5md.dll and libiompstubs5md.dll in
+    torch/lib of the same folder
+  Intel Integrated Performance Primitives 2021.10, built into
+    Python/Packages/cv2/cv2.pyd
+  Microsoft Visual C++ runtime, msvcp140, vcruntime140, vcomp140 and concrt140
+
+
+5. .NET dependencies and exact versions
+
+Microsoft.NETCore.App.Runtime.win-x64 10.0.15
+  Microsoft.NETCore.App.Runtime.win-x64-LICENSE.TXT
+  https://github.com/dotnet/dotnet/tree/8e0f8ed2312954727f8919d7d1c2f78b483b4ee7
+  https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64/10.0.15
+
+Microsoft.WindowsDesktop.App.Runtime.win-x64 10.0.15
+  Microsoft.WindowsDesktop.App.Runtime.win-x64-LICENSE
+  https://github.com/dotnet/dotnet/tree/8e0f8ed2312954727f8919d7d1c2f78b483b4ee7
+  https://www.nuget.org/packages/Microsoft.WindowsDesktop.App.Runtime.win-x64/10.0.15
+
+DynamicData 9.4.31
+  DynamicData-LICENSE
+  https://github.com/reactiveui/DynamicData/tree/8db480674d0971c46e4ea872c74f3973e2496e2b
+  https://www.nuget.org/packages/DynamicData/9.4.31
+
+FluentResults 3.15.2
+  FluentResults-LICENSE.txt
+  https://github.com/altmann/FluentResults/tree/8b675de7e8b6e4c0921e95138c99e15fd52cde40
+  https://www.nuget.org/packages/FluentResults/3.15.2
+
+GameFinder.Common 4.9.0
+  ../LICENSE.txt
+  https://github.com/erri120/GameFinder/tree/efa23bd6d02ec07aa9fb1abe1025efafe3190d9f
+  https://www.nuget.org/packages/GameFinder.Common/4.9.0
+
+GameFinder.RegistryUtils 4.9.0
+  ../LICENSE.txt
+  https://github.com/erri120/GameFinder/tree/efa23bd6d02ec07aa9fb1abe1025efafe3190d9f
+  https://www.nuget.org/packages/GameFinder.RegistryUtils/4.9.0
+
+GameFinder.StoreHandlers.GOG 4.9.0
+  ../LICENSE.txt
+  https://github.com/erri120/GameFinder/tree/efa23bd6d02ec07aa9fb1abe1025efafe3190d9f
+  https://www.nuget.org/packages/GameFinder.StoreHandlers.GOG/4.9.0
+
+GameFinder.StoreHandlers.Steam 4.9.0
+  ../LICENSE.txt
+  https://github.com/erri120/GameFinder/tree/efa23bd6d02ec07aa9fb1abe1025efafe3190d9f
+  https://www.nuget.org/packages/GameFinder.StoreHandlers.Steam/4.9.0
+
+GameFinder.StoreHandlers.Xbox 4.9.0
+  ../LICENSE.txt
+  https://github.com/erri120/GameFinder/tree/efa23bd6d02ec07aa9fb1abe1025efafe3190d9f
+  https://www.nuget.org/packages/GameFinder.StoreHandlers.Xbox/4.9.0
+
+GameFinder.Wine 4.9.0
+  ../LICENSE.txt
+  https://github.com/erri120/GameFinder/tree/efa23bd6d02ec07aa9fb1abe1025efafe3190d9f
+  https://www.nuget.org/packages/GameFinder.Wine/4.9.0
+
+ini-parser-netstandard 2.5.3
+  ini-parser-netstandard-LICENSE.txt
+  https://github.com/rickyah/ini-parser
+  https://www.nuget.org/packages/ini-parser-netstandard/2.5.3
+
+K4os.Compression.LZ4 1.3.8
+  K4os.Compression.LZ4-LICENSE.txt
+  https://github.com/MiloszKrajewski/K4os.Compression.LZ4/tree/1.3.8
+  https://www.nuget.org/packages/K4os.Compression.LZ4/1.3.8
+
+K4os.Compression.LZ4.Streams 1.3.8
+  K4os.Compression.LZ4-LICENSE.txt
+  https://github.com/MiloszKrajewski/K4os.Compression.LZ4/tree/1.3.8
+  https://www.nuget.org/packages/K4os.Compression.LZ4.Streams/1.3.8
+
+K4os.Hash.xxHash 1.0.8
+  K4os.Hash.xxHash-LICENSE.txt
+  https://github.com/MiloszKrajewski/K4os.Hash.xxHash/tree/1.0.8
+  https://www.nuget.org/packages/K4os.Hash.xxHash/1.0.8
+
+Loqui 4.0.0
+  ../LICENSE.txt
+  https://github.com/Noggog/Loqui/tree/ac67442320f780736f20f904128d454a132e11cd
+  https://www.nuget.org/packages/Loqui/4.0.0
+
+Microsoft.Extensions.DependencyInjection.Abstractions 9.0.4
+  Microsoft.Extensions.DependencyInjection.Abstractions-LICENSE.TXT
+  https://github.com/dotnet/runtime/tree/f57e6dc747158ab7ade4e62a75a6750d16b771e8
+  https://www.nuget.org/packages/Microsoft.Extensions.DependencyInjection.Abstractions/9.0.4
+
+Microsoft.Extensions.Logging.Abstractions 9.0.4
+  Microsoft.Extensions.Logging.Abstractions-LICENSE.TXT
+  https://github.com/dotnet/runtime/tree/f57e6dc747158ab7ade4e62a75a6750d16b771e8
+  https://www.nuget.org/packages/Microsoft.Extensions.Logging.Abstractions/9.0.4
+
+Mutagen.Bethesda.Core 0.55.0
+  ../LICENSE.txt
+  https://github.com/Mutagen-Modding/Mutagen/tree/3a19f92bd3671dbf18ef162cb61031b9629dfaf7
+  https://www.nuget.org/packages/Mutagen.Bethesda.Core/0.55.0
+
+Mutagen.Bethesda.Kernel 0.55.0
+  ../LICENSE.txt
+  https://github.com/Mutagen-Modding/Mutagen/tree/3a19f92bd3671dbf18ef162cb61031b9629dfaf7
+  https://www.nuget.org/packages/Mutagen.Bethesda.Kernel/0.55.0
+
+Mutagen.Bethesda.Starfield 0.55.0
+  ../LICENSE.txt
+  https://github.com/Mutagen-Modding/Mutagen/tree/3a19f92bd3671dbf18ef162cb61031b9629dfaf7
+  https://www.nuget.org/packages/Mutagen.Bethesda.Starfield/0.55.0
+
+NexusMods.Paths 0.19.1
+  ../LICENSE.txt
+  https://github.com/Nexus-Mods/NexusMods.Paths/tree/99b62efd5af88b83a0bc9eba8b3607afe802bbed
+  https://www.nuget.org/packages/NexusMods.Paths/0.19.1
+
+Noggog.CSharpExt 5.0.2
+  ../LICENSE.txt
+  https://github.com/Noggog/CSharpExt/tree/b54dab039009cb3e05c7d7d0f401ceefbcdb4b5d
+  https://www.nuget.org/packages/Noggog.CSharpExt/5.0.2
+
+OneOf 3.0.271
+  OneOf-LICENSE.txt
+  https://github.com/mcintyre321/OneOf/tree/6e02dbe75d0f20f198c640d4c04190a85c5ac9e6
+  https://www.nuget.org/packages/OneOf/3.0.271
+
+Reloaded.Memory 9.4.2
+  Reloaded.Memory-LICENSE.md
+  https://github.com/Reloaded-Project/Reloaded.Memory/tree/6bab99d723bf6f783d24ed0d489db28ea5d9e075
+  https://www.nuget.org/packages/Reloaded.Memory/9.4.2
+
+SharpZipLib 1.4.2
+  SharpZipLib-LICENSE.txt
+  https://github.com/icsharpcode/SharpZipLib/tree/33f64eb0f28cdd2b084cb822fcc224c7c5aba553
+  https://www.nuget.org/packages/SharpZipLib/1.4.2
+
+StrongInject 1.4.4
+  StrongInject-LICENSE.txt
+  https://github.com/YairHalberstadt/stronginject/tree/6f3077c68b1ebd9c56663456efb67ef90886942e
+  https://www.nuget.org/packages/StrongInject/1.4.4
+
+System.IO.Abstractions 22.1.1
+  System.IO.Abstractions-LICENSE.txt
+  https://github.com/TestableIO/System.IO.Abstractions/tree/a091ac7f9655f61aeaeb28baf452c1a96c546ba8
+  https://www.nuget.org/packages/System.IO.Abstractions/22.1.1
+
+System.Reactive 6.1.0
+  System.Reactive-LICENSE.txt
+  https://github.com/dotnet/reactive/tree/f4da16f15a3cde97f178396ea6e3489cc893651f
+  https://www.nuget.org/packages/System.Reactive/6.1.0
+
+TestableIO.System.IO.Abstractions 22.1.1
+  System.IO.Abstractions-LICENSE.txt
+  https://github.com/TestableIO/System.IO.Abstractions/tree/a091ac7f9655f61aeaeb28baf452c1a96c546ba8
+  https://www.nuget.org/packages/TestableIO.System.IO.Abstractions/22.1.1
+
+TestableIO.System.IO.Abstractions.Wrappers 22.1.1
+  System.IO.Abstractions-LICENSE.txt
+  https://github.com/TestableIO/System.IO.Abstractions/tree/a091ac7f9655f61aeaeb28baf452c1a96c546ba8
+  https://www.nuget.org/packages/TestableIO.System.IO.Abstractions.Wrappers/22.1.1
+
+Testably.Abstractions.FileSystem.Interface 10.1.0
+  Testably.Abstractions.FileSystem.Interface-LICENSE.txt
+  https://github.com/Testably/Testably.Abstractions/tree/1253c6bd6309cb15623fac09bd841e782bbca626
+  https://www.nuget.org/packages/Testably.Abstractions.FileSystem.Interface/10.1.0
+
+TransparentValueObjects.Abstractions 1.1.0
+  TransparentValueObjects.Abstractions-LICENSE.txt
+  https://github.com/erri120/TransparentValueObjects/tree/ff32127019b0f53480f5e9c1867924b14138999c
+  https://www.nuget.org/packages/TransparentValueObjects.Abstractions/1.1.0
+
+ValveKeyValue 0.13.1.398
+  ValveKeyValue-LICENSE.txt
+  https://github.com/ValveResourceFormat/ValveKeyValue/tree/c7d0dcce45a32123e376c30c6fb9a016d6ebf294
+  https://www.nuget.org/packages/ValveKeyValue/0.13.1.398
