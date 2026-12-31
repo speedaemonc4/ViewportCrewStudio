@@ -1,6 +1,6 @@
 Source code, versions and credits
 
-Viewport Crew Studio 1.1.0, installer revision 2
+Viewport Crew Studio 1.1.1
 Copyright 2026 the Viewport Crew Studio contributors. GNU GPL, version 3 only.
 The complete source comes with the program. The C# and XAML code, the project,
 the locked dependencies and the packaging scripts are in Source. The Python
@@ -8,11 +8,11 @@ scripts in PortraitEngine are the program itself and are shipped as source,
 together with the numeric calibration files and model inputs they use.
 All other programs and libraries keep the licenses of their authors.
 
-The web installer checks every download against its pinned SHA-256 digest.
+The installer checks every download against its pinned SHA-256 digest.
 Source/web-downloads.txt lists primary addresses, file sizes and digests.
-Source/setup.iss lists the alternate Blender mirrors. The offline installer
-includes both hardware variants and their required files. The program
-itself does not contact these addresses.
+Source/setup.iss lists the alternate Blender mirrors. The file checker in
+Source/Installer verifies the installed files before setup requests any
+missing packages. The program itself does not contact these addresses.
 This file says where the source of every other part is.
 If an address stops working, ask the publisher of Viewport Crew Studio on the
 page where you downloaded it. The source of the GPL parts stays available for

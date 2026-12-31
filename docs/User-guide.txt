@@ -1,5 +1,18 @@
-Viewport Crew Studio 1.1.0
+Viewport Crew Studio 1.1.1
 Player presets and crew members for Starfield
+
+INSTALL, UPDATE OR REPAIR
+
+Use the same Windows installer every time. Close Crew Studio first.
+Setup finds the registered copy for this Windows account and updates that
+folder in place. If it cannot find your installation, select the original
+Crew Studio folder. Do not uninstall first.
+
+Setup checks the required files for your hardware. It reuses healthy libraries
+and downloads only packages containing missing, outdated or damaged files.
+Keep setup open while it scans. Checks can take several minutes.
+If a download fails, retry it or cancel before installing. Your work stays in
+place. Existing crew plugins need the separate repair described below.
 
 PLAYER PRESETS
 
@@ -71,8 +84,8 @@ YOU NEED
   (N editions also need Microsoft's Media Feature Pack: Settings, Optional features)
 - Starfield from Steam or the Xbox app
 - 16 GB of memory
-- An internet connection for the web installation. With an NVIDIA graphics card Setup downloads about 3.1 GB, else 1.1 GB.
-- About 8 GB of free space during the installation, 5 GB afterwards. Without an NVIDIA card 4 GB and 2 GB.
+- Internet for missing packages. A first install downloads about 3.1 GB with NVIDIA or 1.1 GB for CPU.
+- Allow 13 GB free during a first NVIDIA installation or 6 GB for CPU, including temporary files.
 - Recommended: an NVIDIA graphics card of the GTX 16 or RTX series with 6 GB or more.
   With any other card the processor does the work. A build then takes one to two hours, and more on older processors.
   If you add an NVIDIA card later, run the setup again. It then installs the faster version.
@@ -93,6 +106,27 @@ The Viewport has room for sixteen crew members made with this app. To make room,
 If you have hired someone, dismiss them in the game and save before you remove them.
 
 
+UPDATING AN OLDER CREW MEMBER
+
+Before 1.1.1, a crew plugin could override New Atlantis land and water settings.
+It also used the keyword that makes the game remove unassigned generic hires
+when they unload. Keep older hires assigned until you have repaired the plugin.
+
+Installing 1.1.1 does not change existing crew files or saves. For each old crew
+member, back up your save and close Starfield and your mod manager. Choose Crew
+member, open My crew, select Fix older ESM and confirm the actual Viewport_*.esm.
+For MO2 choose the plugin inside its mod folder. For an external manager such as
+Vortex, extract the original ZIP to a separate folder, fix the ESM there and
+repack it with both original BA2s. Replace the old mod in the same profile.
+Keep the same filename and enable only one copy. Do not remove the recruit
+through My crew for this repair. The app saves an original .esm.bak in Exports.
+The original ZIP remains unchanged. Reinstalling it would undo the repair.
+
+The fix cannot restore someone already deleted or disabled in a save. If needed,
+use a save from before they unloaded. The cleanup rule was checked in Bethesda's
+scripts. Reassignment after unloading has not yet been verified in a live game.
+Player presets do not require this repair.
+
 IF SOMETHING DOES NOT WORK
 
 - "Starfield was not found": select Game data and choose your Starfield folder.
@@ -104,8 +138,8 @@ IF SOMETHING DOES NOT WORK
 
 PRIVACY
 
-The app processes portraits locally. The online installer needs internet access during setup.
-Setup verifies the libraries from their publishers or mirrors. High Detail exports can include photo-derived textures. Previews are kept in the app's folder under Reviews, the newest fifteen at most.
+The app processes portraits locally. Healthy installations can update without downloading libraries.
+The installer verifies libraries from their publishers and mirrors. High Detail exports can contain photo-derived textures. Previews are kept in the app's folder under Reviews, the newest fifteen at most.
 
 
 LICENSE
