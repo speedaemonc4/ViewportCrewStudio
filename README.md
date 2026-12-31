@@ -2,7 +2,7 @@
 
 Create a recruitable crew member or a playable character preset for **Starfield** from portraits. Preview the face, adjust the details and choose how to install it. Portrait processing happens on your PC.
 
-**[Download 1.1.1 for Windows · 18.7 MB](https://github.com/speedaemonc4/ViewportCrewStudio/releases/download/v1.1.1/ViewportCrewStudio-Setup-1.1.1.exe)** &nbsp; · &nbsp; [Release notes](https://github.com/speedaemonc4/ViewportCrewStudio/releases/latest) &nbsp; · &nbsp; [User guide](docs/User-guide.txt)
+**[Download 1.1.1 for Windows · 18.7 MB](https://github.com/speedaemonc4/ViewportCrewStudio/releases/download/v1.1.1/ViewportCrewStudio-Setup-1.1.1.exe)** &nbsp; · &nbsp; **[💬 Discord support](https://discord.gg/9KsH8PZevs)** &nbsp; · &nbsp; [Release notes](https://github.com/speedaemonc4/ViewportCrewStudio/releases/latest) &nbsp; · &nbsp; [User guide](docs/User-guide.txt)
 
 ## Install, update or repair
 
@@ -34,7 +34,7 @@ You need Starfield on PC and 16 GB of RAM. A GTX 16-series or RTX GPU with at le
 
 Setup retries a failed Blender download through additional mirrors. If needed, put the [original Blender 4.5.18 Windows x64 ZIP](https://mirror.blender.org/release/Blender4.5/blender-4.5.18-windows-x64.zip) beside the installer. Keep its original name and leave it zipped. Select **Retry**. The installer checks the same SHA-256 digest for every source.
 
-For help, [open an issue](https://github.com/speedaemonc4/ViewportCrewStudio/issues/new) with the installer version, step number and exact error. Keep private portraits, Windows account names and personal paths out of public reports.
+For help, [join V3ngeance Modding on Discord](https://discord.gg/9KsH8PZevs). To report a bug, [open an issue](https://github.com/speedaemonc4/ViewportCrewStudio/issues/new) with the installer version, step number and exact error. Keep private portraits, Windows account names and personal paths out of public reports.
 
 ## Files and privacy
 
