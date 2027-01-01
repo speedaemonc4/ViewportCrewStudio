@@ -1,4 +1,4 @@
-Viewport Crew Studio 1.1.1
+Viewport Crew Studio 1.1.2
 Player presets and crew members for Starfield
 
 INSTALL, UPDATE OR REPAIR
@@ -64,7 +64,8 @@ QUICK START
 2. Drop a clear front portrait of one adult onto the left side.
    A three-quarter view and a side shot make the likeness much better.
 3. Choose a specialty and, if you like, a name.
-4. Select Build. With a recommended NVIDIA graphics card this takes about ten minutes, with any other card one to two hours.
+4. Select Build. With a recommended NVIDIA graphics card this takes about ten minutes or less.
+   Other graphics cards take longer, because the processor does part of the work.
 5. Compare the faces. If you want to change something, open Appearance.
    Another hairstyle, eye color or slider takes three to four minutes and leaves the rest of the face as it is.
 6. Tick "I approve this NPC preview" and select Install in Starfield.
@@ -75,7 +76,12 @@ HIGH DETAIL MODE
 
 High Detail Mode uses the skin and facial features from your portraits.
 Use your own photos, a fictional adult or photos of an adult who has given permission.
-If a photo skin fit fails, use a clear, well-lit front view and build again.
+If High Detail could not be used, the first line below the preview says so. Do not approve that
+preview if you wanted the real skin. Use a clear, well-lit front view and build again.
+
+Brows, freckles, blushing, makeup and skin tone come from your photos. To push them further, open
+Appearance and move Small marks (freckles), Rosiness, Lightness or Warmth. They work on top of the match.
+Bangs that hang over the forehead are left out of the skin. If one brow is covered, the other one is used for both.
 
 
 YOU NEED
@@ -87,7 +93,9 @@ YOU NEED
 - Internet for missing packages. A first install downloads about 3.1 GB with NVIDIA or 1.1 GB for CPU.
 - Allow 13 GB free during a first NVIDIA installation or 6 GB for CPU, including temporary files.
 - Recommended: an NVIDIA graphics card of the GTX 16 or RTX series with 6 GB or more.
-  With any other card the processor does the work. A build then takes one to two hours, and more on older processors.
+  AMD Radeon RX 5000 and newer and Intel Arc cards now draw the pictures too. This is new and could not be tested on
+  every card. The app compares the first picture with one made by the processor and uses the processor if they differ.
+  Without a suitable card the processor does all the work. A build can then take one to two hours.
   If you add an NVIDIA card later, run the setup again. It then installs the faster version.
 
 Close Starfield while you build and install.
@@ -112,7 +120,7 @@ Before 1.1.1, a crew plugin could override New Atlantis land and water settings.
 It also used the keyword that makes the game remove unassigned generic hires
 when they unload. Keep older hires assigned until you have repaired the plugin.
 
-Installing 1.1.1 does not change existing crew files or saves. For each old crew
+Installing an update does not change existing crew files or saves. For each old crew
 member, back up your save and close Starfield and your mod manager. Choose Crew
 member, open My crew, select Fix older ESM and confirm the actual Viewport_*.esm.
 For MO2 choose the plugin inside its mod folder. For an external manager such as

@@ -1,6 +1,6 @@
 Source code, versions and credits
 
-Viewport Crew Studio 1.1.1
+Viewport Crew Studio 1.1.2
 Copyright 2026 the Viewport Crew Studio contributors. GNU GPL, version 3 only.
 The complete source comes with the program. The C# and XAML code, the project,
 the locked dependencies and the packaging scripts are in Source. The Python

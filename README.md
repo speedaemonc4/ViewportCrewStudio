@@ -2,7 +2,7 @@
 
 Create a recruitable crew member or a playable character preset for **Starfield** from portraits. Preview the face, adjust the details and choose how to install it. Portrait processing happens on your PC.
 
-**[Download 1.1.1 for Windows · 18.7 MB](https://github.com/speedaemonc4/ViewportCrewStudio/releases/download/v1.1.1/ViewportCrewStudio-Setup-1.1.1.exe)** &nbsp; · &nbsp; **[💬 Discord support](https://discord.gg/9KsH8PZevs)** &nbsp; · &nbsp; [Release notes](https://github.com/speedaemonc4/ViewportCrewStudio/releases/latest) &nbsp; · &nbsp; [User guide](docs/User-guide.txt)
+**[Download 1.1.2 for Windows · 18.7 MB](https://github.com/speedaemonc4/ViewportCrewStudio/releases/download/v1.1.2/ViewportCrewStudio-Setup-1.1.2.exe)** &nbsp; · &nbsp; **[💬 Discord support](https://discord.gg/9KsH8PZevs)** &nbsp; · &nbsp; [Release notes](https://github.com/speedaemonc4/ViewportCrewStudio/releases/latest) &nbsp; · &nbsp; [User guide](docs/User-guide.txt)
 
 ## Install, update or repair
 
@@ -28,7 +28,7 @@ Use the same installer each time. Close Crew Studio first. Setup finds the insta
 
 For crew members, choose direct game installation, Mod Organizer 2 or **ZIP file only**. For Vortex, import the exported ZIP as a local mod. Player presets always export to ZIP. For High Detail, keep the Skin Tone number shown at export. A different tone can hide the photo detail.
 
-You need Starfield on PC and 16 GB of RAM. A GTX 16-series or RTX GPU with at least 6 GB of VRAM is recommended. CPU processing takes longer. Windows N editions also need the Media Feature Pack.
+You need Starfield on PC and 16 GB of RAM. A GTX 16-series or RTX GPU with at least 6 GB of VRAM is recommended. AMD Radeon RX 5000 and newer and Intel Arc cards draw the previews. Support for them is new, and the app switches to the CPU if a card gives a wrong picture. CPU processing takes longer. Windows N editions also need the Media Feature Pack.
 
 ## Install help
 
